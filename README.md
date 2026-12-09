@@ -68,7 +68,6 @@ On one 106-minute Spanish (Latin American) call, compared against Microsoft Team
 - [Engines](docs/engines.md): measurements and how to choose.
 - [Teams speaker names](docs/teams-speaker-names.md): how names are read, and its limits.
 - [Privacy](docs/privacy.md): what stays on your Mac and what touches the network.
-- [Project page](https://sangaritta.github.io/minuta-meeting-recorder/)
 
 ## Known limitations
 
