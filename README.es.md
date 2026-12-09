@@ -21,11 +21,15 @@ Minuta es una app ligera de **barra de menú para Macs con Apple Silicon** que g
 - Herramientas de Swift (Xcode o Command Line Tools)
 - [`uv`](https://docs.astral.sh/uv/) solo si quieres el motor Whisper
 
-## Instalación
+## Descarga
+
+Baja el `Minuta-*-arm64.zip` más reciente desde [Releases](https://github.com/sangaritta/minuta-meeting-recorder/releases/latest), descomprímelo y mueve `Minuta.app` a `/Applications`. La app tiene firma ad-hoc y no está notarizada, así que macOS bloqueará el primer arranque: clic derecho, **Abrir** y confirma. Para usar Whisper, compila desde el código.
+
+## Compilar desde el código
 
 ```bash
-git clone https://github.com/sangaritta/minuta.git
-cd minuta
+git clone https://github.com/sangaritta/minuta-meeting-recorder.git
+cd minuta-meeting-recorder
 
 # opcional: motor Whisper (descarga ~3 GB una vez; después todo corre sin red)
 ./Scripts/setup.sh

@@ -1,0 +1,9 @@
+# Minuta
+
+> Private, on-device meeting recorder and transcriber for macOS (Apple Silicon). Menu-bar app; no cloud, no account. MIT license.
+
+- [README](https://github.com/sangaritta/minuta-meeting-recorder/blob/main/README.md): overview, install, usage
+- [Engines](https://github.com/sangaritta/minuta-meeting-recorder/blob/main/docs/engines.md): Apple SpeechTranscriber vs Whisper (MLX), measurements and caveats
+- [Architecture](https://github.com/sangaritta/minuta-meeting-recorder/blob/main/docs/architecture.md): recording pipeline and crash safety
+- [Teams speaker names](https://github.com/sangaritta/minuta-meeting-recorder/blob/main/docs/teams-speaker-names.md): how names are read via accessibility
+- [Privacy](https://github.com/sangaritta/minuta-meeting-recorder/blob/main/docs/privacy.md): what stays local

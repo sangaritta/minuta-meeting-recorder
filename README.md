@@ -25,11 +25,15 @@ Meeting recorders usually upload your audio to a server. Minuta doesn't: recordi
 - Swift toolchain (Xcode or Command Line Tools) to build
 - [`uv`](https://docs.astral.sh/uv/) only if you want the Whisper engine
 
-## Install
+## Download
+
+Grab the latest `Minuta-*-arm64.zip` from [Releases](https://github.com/sangaritta/minuta-meeting-recorder/releases/latest), unzip it and move `Minuta.app` to `/Applications`. The build is ad-hoc signed and not notarized, so macOS will block the first launch: right-click the app, choose **Open**, then confirm. To use the Whisper engine, build from source.
+
+## Build from source
 
 ```bash
-git clone https://github.com/sangaritta/minuta.git
-cd minuta
+git clone https://github.com/sangaritta/minuta-meeting-recorder.git
+cd minuta-meeting-recorder
 
 # optional: Whisper engine (downloads ~3 GB model once; everything afterwards runs offline)
 ./Scripts/setup.sh
@@ -64,6 +68,7 @@ On one 106-minute Spanish (Latin American) call, compared against Microsoft Team
 - [Engines](docs/engines.md): measurements and how to choose.
 - [Teams speaker names](docs/teams-speaker-names.md): how names are read, and its limits.
 - [Privacy](docs/privacy.md): what stays on your Mac and what touches the network.
+- [Project page](https://sangaritta.github.io/minuta-meeting-recorder/)
 
 ## Known limitations
 
